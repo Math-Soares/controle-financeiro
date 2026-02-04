@@ -16,8 +16,5 @@ O sistema é uma aplicação de terminal para gerenciamento de finanças pessoai
 - **Python 3**
 - Biblioteca `datetime` (Nativa)
 
-## 👤 Autor
-- [Matheus Soares](https://github.com/Math-Soares)
-
 ---
 *Este projeto marca o início da minha jornada no desenvolvimento de software no IFAL.*
